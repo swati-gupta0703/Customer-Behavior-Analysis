@@ -1,4 +1,4 @@
-# Customer Behavior Analysis
+# ShopSense: Customer Shopping Behavior Analysis
 
 An end-to-end data analysis project on customer shopping data using **Python, SQL Server and Power BI**.
 
